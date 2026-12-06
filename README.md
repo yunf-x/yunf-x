@@ -1,6 +1,6 @@
 # Hi, I'm Yun 👋
 
-**PhD Candidate in Computer Science @ The University of Sydney**
+**PhD Candidate @ The University of Sydney**
 
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=glexWIMAAAAJ)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yunfang/)
